@@ -23,6 +23,10 @@ test('finds the minimap on a full screenshot, then the aircraft on the minimap',
     assert.ok(b.ok, b.reason);
     assert.strictEqual(b.position.referenceAirport, 'IRFD');
     assert.ok(b.position.distanceNm < 0.5, `parked at the airport (${b.position.distanceNm} nm)`);
+    // the same fix on the world-map grid (centre origin, 1/16 px): Rockford, a couple of hundred units from IRFD
+    assert.strictEqual(b.grid.island, 'Greater Rockford');
+    assert.ok(Math.abs(b.grid.x - 985) < 160 && Math.abs(b.grid.y - -5125) < 160, `grid ${b.grid.x}, ${b.grid.y}`);
+    assert.match(b.grid.nearest[0].where, /IRFD Rockford/);
     const blank = await t.submit('N1', 'full', jpeg.encode({ width: 64, height: 64, data: Buffer.alloc(64 * 64 * 4, 40) }, 80).data);
     assert.strictEqual(blank.ok, false);
   } finally { t.stop(); }

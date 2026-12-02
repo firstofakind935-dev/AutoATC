@@ -1,0 +1,3997 @@
+{
+ "grid": {
+  "image": "world-map.png",
+  "width": 1874,
+  "height": 1412,
+  "origin": {
+   "px": 937,
+   "py": 706
+  },
+  "unitsPerPixel": 16,
+  "axes": "x right (east), y up (north)",
+  "fromPixel": "x = (px - 937) * 16, y = (706 - py) * 16",
+  "toPixel": "px = 937 + x / 16, py = 706 - y / 16"
+ },
+ "attribution": "Airports, waypoints and airspace from 24SPY by Tiago Murteira (tiaguinho_2009), non-commercial use with attribution; extra airport anchors from 24Radar.",
+ "locations": [
+  {
+   "name": "Rockford",
+   "id": "IRFD",
+   "type": "airport",
+   "px": 997.8,
+   "py": 1018.2,
+   "source": "24SPY",
+   "x": 973,
+   "y": -4995
+  },
+  {
+   "name": "Perth",
+   "id": "IPPH",
+   "type": "airport",
+   "px": 1307.2,
+   "py": 406.8,
+   "source": "24SPY",
+   "x": 5923,
+   "y": 4787
+  },
+  {
+   "name": "Izolirani",
+   "id": "IZOL",
+   "type": "airport",
+   "px": 1701,
+   "py": 760.8,
+   "source": "24SPY",
+   "x": 12224,
+   "y": -877
+  },
+  {
+   "name": "Tokyo",
+   "id": "ITKO",
+   "type": "airport",
+   "px": 927.2,
+   "py": 235.8,
+   "source": "24SPY",
+   "x": -157,
+   "y": 7523
+  },
+  {
+   "name": "Larnaca",
+   "id": "ILAR",
+   "type": "airport",
+   "px": 1356.8,
+   "py": 1188.8,
+   "source": "24SPY",
+   "x": 6717,
+   "y": -7725
+  },
+  {
+   "name": "Grindavik",
+   "id": "IGRV",
+   "type": "airport",
+   "px": 407.2,
+   "py": 666.2,
+   "source": "24SPY",
+   "x": -8477,
+   "y": 637
+  },
+  {
+   "name": "Saint Barthélemy",
+   "id": "IBTH",
+   "type": "airport",
+   "px": 1128,
+   "py": 643.4,
+   "source": "24SPY",
+   "x": 3056,
+   "y": 1002
+  },
+  {
+   "name": "Sauthemptona",
+   "id": "ISAU",
+   "type": "airport",
+   "px": 362.4,
+   "py": 1116,
+   "source": "24SPY",
+   "x": -9194,
+   "y": -6560
+  },
+  {
+   "name": "Paphos",
+   "id": "IPAP",
+   "type": "airport",
+   "px": 1510.6,
+   "py": 1214.8,
+   "source": "24SPY",
+   "x": 9178,
+   "y": -8141
+  },
+  {
+   "name": "Mellor",
+   "id": "IMLR",
+   "type": "airport",
+   "px": 755.6,
+   "py": 927.4,
+   "source": "24SPY",
+   "x": -2902,
+   "y": -3542
+  },
+  {
+   "name": "Saba",
+   "id": "IDCS",
+   "type": "airport",
+   "px": 973.2,
+   "py": 48.2,
+   "source": "24SPY",
+   "x": 579,
+   "y": 10525
+  },
+  {
+   "name": "Garry",
+   "id": "IGAR",
+   "type": "airport",
+   "px": 802.4,
+   "py": 1059.2,
+   "source": "24SPY",
+   "x": -2154,
+   "y": -5651
+  },
+  {
+   "name": "McConnell",
+   "id": "IIAB",
+   "type": "airport",
+   "px": 1380.6,
+   "py": 1306.6,
+   "source": "24SPY",
+   "x": 7098,
+   "y": -9610
+  },
+  {
+   "name": "Scampton",
+   "id": "ISCM",
+   "type": "airport",
+   "px": 1579.2,
+   "py": 638.6,
+   "source": "24SPY",
+   "x": 10275,
+   "y": 1078
+  },
+  {
+   "name": "Boltic",
+   "id": "IBLT",
+   "type": "airport",
+   "px": 877.4,
+   "py": 967,
+   "source": "24SPY",
+   "x": -954,
+   "y": -4176
+  },
+  {
+   "name": "Lukla",
+   "id": "ILKL",
+   "type": "airport",
+   "px": 1373,
+   "py": 467.2,
+   "source": "24SPY",
+   "x": 6976,
+   "y": 3821
+  },
+  {
+   "name": "Training Centre",
+   "id": "ITRN",
+   "type": "airport",
+   "px": 1012.6,
+   "py": 1158.2,
+   "source": "24SPY",
+   "x": 1210,
+   "y": -7235
+  },
+  {
+   "name": "Al Najaf",
+   "id": "IJAF",
+   "type": "airport",
+   "px": 1720.6,
+   "py": 712.2,
+   "source": "24SPY",
+   "x": 12538,
+   "y": -99
+  },
+  {
+   "name": "Henstridge",
+   "id": "IHEN",
+   "type": "airport",
+   "px": 1295,
+   "py": 1318,
+   "source": "24SPY",
+   "x": 5728,
+   "y": -9792
+  },
+  {
+   "name": "Barra",
+   "id": "IBAR",
+   "type": "airport",
+   "px": 1448.8,
+   "py": 1274.6,
+   "source": "24SPY",
+   "x": 8189,
+   "y": -9098
+  },
+  {
+   "name": "Skopelos",
+   "id": "ISKP",
+   "type": "airport",
+   "px": 1418.4,
+   "py": 904.6,
+   "source": "24SPY",
+   "x": 7702,
+   "y": -3178
+  },
+  {
+   "name": "Sea Haven",
+   "id": "SHV",
+   "type": "airport",
+   "px": 1394.4,
+   "py": 402,
+   "source": "24SPY",
+   "x": 7318,
+   "y": 4864
+  },
+  {
+   "name": "Waterloo",
+   "id": "OWO",
+   "type": "airport",
+   "px": 944.6,
+   "py": 903.2,
+   "source": "24SPY",
+   "x": 122,
+   "y": -3155
+  },
+  {
+   "name": "Tavaro Seabase",
+   "id": "TVO",
+   "type": "seabase",
+   "px": 419.6,
+   "py": 697.4,
+   "source": "24SPY",
+   "x": -8278,
+   "y": 138
+  },
+  {
+   "name": "Keflavik",
+   "id": "IKFL",
+   "type": "airport",
+   "px": 408,
+   "py": 684,
+   "source": "24Radar map anchor (direct (visible runway/taxiway pattern identified in the image))",
+   "x": -8464,
+   "y": 352
+  },
+  {
+   "name": "Pingyeri",
+   "id": "ITEY",
+   "type": "airport",
+   "px": 442,
+   "py": 666,
+   "source": "24Radar map anchor (derived-from-IKFL)",
+   "x": -7920,
+   "y": 640
+  },
+  {
+   "name": "Grindavik Coast Guard",
+   "id": "IGCG",
+   "type": "airport",
+   "px": 456,
+   "py": 630,
+   "source": "24Radar map anchor (derived-from-IKFL)",
+   "x": -7696,
+   "y": 1216
+  },
+  {
+   "name": "UFO Base",
+   "id": "IUFO",
+   "type": "airfield",
+   "px": 1206,
+   "py": 598,
+   "source": "24Radar map anchor (derived-from-IBTH)",
+   "x": 4304,
+   "y": 1728
+  },
+  {
+   "name": "Bird Island",
+   "id": "IBRD",
+   "type": "airport",
+   "px": 920,
+   "py": 302,
+   "source": "24Radar map anchor (fitted-only, snapped onto nearest landmass (no unambiguous runway visible at this image resolution))",
+   "x": -272,
+   "y": 6464
+  },
+  {
+   "name": "ENDER",
+   "id": "ENDER",
+   "type": "waypoint",
+   "px": 747,
+   "py": 734,
+   "source": "24SPY",
+   "x": -3040,
+   "y": -448
+  },
+  {
+   "name": "KENED",
+   "id": "KENED",
+   "type": "waypoint",
+   "px": 876.4,
+   "py": 776.4,
+   "source": "24SPY",
+   "x": -970,
+   "y": -1126
+  },
+  {
+   "name": "SETHR",
+   "id": "SETHR",
+   "type": "waypoint",
+   "px": 1102,
+   "py": 834,
+   "source": "24SPY",
+   "x": 2640,
+   "y": -2048
+  },
+  {
+   "name": "SUNST",
+   "id": "SUNST",
+   "type": "waypoint",
+   "px": 666.6,
+   "py": 797,
+   "source": "24SPY",
+   "x": -4326,
+   "y": -1456
+  },
+  {
+   "name": "BUCFA",
+   "id": "BUCFA",
+   "type": "waypoint",
+   "px": 754.8,
+   "py": 847.4,
+   "source": "24SPY",
+   "x": -2915,
+   "y": -2262
+  },
+  {
+   "name": "KUNAV",
+   "id": "KUNAV",
+   "type": "waypoint",
+   "px": 877.2,
+   "py": 859.6,
+   "source": "24SPY",
+   "x": -957,
+   "y": -2458
+  },
+  {
+   "name": "HAWFA",
+   "id": "HAWFA",
+   "type": "waypoint",
+   "px": 931.4,
+   "py": 887.8,
+   "source": "24SPY",
+   "x": -90,
+   "y": -2909
+  },
+  {
+   "name": "QUEEN",
+   "id": "QUEEN",
+   "type": "waypoint",
+   "px": 1011.2,
+   "py": 942,
+   "source": "24SPY",
+   "x": 1187,
+   "y": -3776
+  },
+  {
+   "name": "LAVNO",
+   "id": "LAVNO",
+   "type": "waypoint",
+   "px": 1084.6,
+   "py": 975.4,
+   "source": "24SPY",
+   "x": 2362,
+   "y": -4310
+  },
+  {
+   "name": "ATPEV",
+   "id": "ATPEV",
+   "type": "waypoint",
+   "px": 1131.8,
+   "py": 957.4,
+   "source": "24SPY",
+   "x": 3117,
+   "y": -4022
+  },
+  {
+   "name": "SAWPE",
+   "id": "SAWPE",
+   "type": "waypoint",
+   "px": 631.4,
+   "py": 877.2,
+   "source": "24SPY",
+   "x": -4890,
+   "y": -2739
+  },
+  {
+   "name": "ICTAM",
+   "id": "ICTAM",
+   "type": "waypoint",
+   "px": 848,
+   "py": 900.6,
+   "source": "24SPY",
+   "x": -1424,
+   "y": -3114
+  },
+  {
+   "name": "BEANS",
+   "id": "BEANS",
+   "type": "waypoint",
+   "px": 639.2,
+   "py": 992.6,
+   "source": "24SPY",
+   "x": -4765,
+   "y": -4586
+  },
+  {
+   "name": "LOGAN",
+   "id": "LOGAN",
+   "type": "waypoint",
+   "px": 744.4,
+   "py": 1014.8,
+   "source": "24SPY",
+   "x": -3082,
+   "y": -4941
+  },
+  {
+   "name": "MOGTA",
+   "id": "MOGTA",
+   "type": "waypoint",
+   "px": 878.8,
+   "py": 1055.2,
+   "source": "24SPY",
+   "x": -931,
+   "y": -5587
+  },
+  {
+   "name": "JAMSI",
+   "id": "JAMSI",
+   "type": "waypoint",
+   "px": 1182.8,
+   "py": 1042.8,
+   "source": "24SPY",
+   "x": 3933,
+   "y": -5389
+  },
+  {
+   "name": "EXMOR",
+   "id": "EXMOR",
+   "type": "waypoint",
+   "px": 763.4,
+   "py": 1103.2,
+   "source": "24SPY",
+   "x": -2778,
+   "y": -6355
+  },
+  {
+   "name": "PEPUL",
+   "id": "PEPUL",
+   "type": "waypoint",
+   "px": 920.8,
+   "py": 1132.6,
+   "source": "24SPY",
+   "x": -259,
+   "y": -6826
+  },
+  {
+   "name": "GODLU",
+   "id": "GODLU",
+   "type": "waypoint",
+   "px": 1101.4,
+   "py": 1111.8,
+   "source": "24SPY",
+   "x": 2630,
+   "y": -6493
+  },
+  {
+   "name": "LAZER",
+   "id": "LAZER",
+   "type": "waypoint",
+   "px": 1172.6,
+   "py": 1141,
+   "source": "24SPY",
+   "x": 3770,
+   "y": -6960
+  },
+  {
+   "name": "EMJAY",
+   "id": "EMJAY",
+   "type": "waypoint",
+   "px": 825.4,
+   "py": 1235.8,
+   "source": "24SPY",
+   "x": -1786,
+   "y": -8477
+  },
+  {
+   "name": "ODOKU",
+   "id": "ODOKU",
+   "type": "waypoint",
+   "px": 991.8,
+   "py": 1236,
+   "source": "24SPY",
+   "x": 877,
+   "y": -8480
+  },
+  {
+   "name": "DEATH",
+   "id": "DEATH",
+   "type": "waypoint",
+   "px": 760.8,
+   "py": 1401,
+   "source": "24SPY",
+   "x": -2819,
+   "y": -11120
+  },
+  {
+   "name": "TRELN",
+   "id": "TRELN",
+   "type": "waypoint",
+   "px": 894.2,
+   "py": 1370.2,
+   "source": "24SPY",
+   "x": -685,
+   "y": -10627
+  },
+  {
+   "name": "REAPR",
+   "id": "REAPR",
+   "type": "waypoint",
+   "px": 1028.8,
+   "py": 1348.4,
+   "source": "24SPY",
+   "x": 1469,
+   "y": -10278
+  },
+  {
+   "name": "MLR",
+   "id": "MLR",
+   "type": "vor",
+   "px": 757.6,
+   "py": 933.6,
+   "source": "24SPY",
+   "x": -2870,
+   "y": -3642
+  },
+  {
+   "name": "BLA",
+   "id": "BLA",
+   "type": "vor",
+   "px": 933.2,
+   "py": 938,
+   "source": "24SPY",
+   "x": -61,
+   "y": -3712
+  },
+  {
+   "name": "RFD",
+   "id": "RFD",
+   "type": "vor",
+   "px": 991.4,
+   "py": 1009.2,
+   "source": "24SPY",
+   "x": 870,
+   "y": -4851
+  },
+  {
+   "name": "GRY",
+   "id": "GRY",
+   "type": "vor",
+   "px": 807.6,
+   "py": 1055,
+   "source": "24SPY",
+   "x": -2070,
+   "y": -5584
+  },
+  {
+   "name": "TRN",
+   "id": "TRN",
+   "type": "vor",
+   "px": 1015.2,
+   "py": 1151.8,
+   "source": "24SPY",
+   "x": 1251,
+   "y": -7133
+  },
+  {
+   "name": "SHELL",
+   "id": "SHELL",
+   "type": "waypoint",
+   "px": 662.2,
+   "py": 121.2,
+   "source": "24SPY",
+   "x": -4397,
+   "y": 9357
+  },
+  {
+   "name": "NIKON",
+   "id": "NIKON",
+   "type": "waypoint",
+   "px": 879.2,
+   "py": 94.6,
+   "source": "24SPY",
+   "x": -925,
+   "y": 9782
+  },
+  {
+   "name": "CHILY",
+   "id": "CHILY",
+   "type": "waypoint",
+   "px": 1116.8,
+   "py": 118.4,
+   "source": "24SPY",
+   "x": 2877,
+   "y": 9402
+  },
+  {
+   "name": "SHIBA",
+   "id": "SHIBA",
+   "type": "waypoint",
+   "px": 784.8,
+   "py": 159,
+   "source": "24SPY",
+   "x": -2435,
+   "y": 8752
+  },
+  {
+   "name": "LETSE",
+   "id": "LETSE",
+   "type": "waypoint",
+   "px": 991.2,
+   "py": 196.2,
+   "source": "24SPY",
+   "x": 867,
+   "y": 8157
+  },
+  {
+   "name": "HONDA",
+   "id": "HONDA",
+   "type": "waypoint",
+   "px": 1160,
+   "py": 196.6,
+   "source": "24SPY",
+   "x": 3568,
+   "y": 8150
+  },
+  {
+   "name": "ASTRO",
+   "id": "ASTRO",
+   "type": "waypoint",
+   "px": 825.8,
+   "py": 259,
+   "source": "24SPY",
+   "x": -1779,
+   "y": 7152
+  },
+  {
+   "name": "GULEG",
+   "id": "GULEG",
+   "type": "waypoint",
+   "px": 727,
+   "py": 328.4,
+   "source": "24SPY",
+   "x": -3360,
+   "y": 6042
+  },
+  {
+   "name": "PIPER",
+   "id": "PIPER",
+   "type": "waypoint",
+   "px": 857.6,
+   "py": 338.6,
+   "source": "24SPY",
+   "x": -1270,
+   "y": 5878
+  },
+  {
+   "name": "ONDER",
+   "id": "ONDER",
+   "type": "waypoint",
+   "px": 974.6,
+   "py": 368,
+   "source": "24SPY",
+   "x": 602,
+   "y": 5408
+  },
+  {
+   "name": "KNIFE",
+   "id": "KNIFE",
+   "type": "waypoint",
+   "px": 1081.6,
+   "py": 343.2,
+   "source": "24SPY",
+   "x": 2314,
+   "y": 5805
+  },
+  {
+   "name": "TUDEP",
+   "id": "TUDEP",
+   "type": "waypoint",
+   "px": 815.4,
+   "py": 435.8,
+   "source": "24SPY",
+   "x": -1946,
+   "y": 4323
+  },
+  {
+   "name": "ALLRY",
+   "id": "ALLRY",
+   "type": "waypoint",
+   "px": 1156.8,
+   "py": 437,
+   "source": "24SPY",
+   "x": 3517,
+   "y": 4304
+  },
+  {
+   "name": "HME",
+   "id": "HME",
+   "type": "vor",
+   "px": 935.8,
+   "py": 242.2,
+   "source": "24SPY",
+   "x": -19,
+   "y": 7421
+  },
+  {
+   "name": "CRAZY",
+   "id": "CRAZY",
+   "type": "waypoint",
+   "px": 1330.4,
+   "py": 203.4,
+   "source": "24SPY",
+   "x": 6294,
+   "y": 8042
+  },
+  {
+   "name": "WOTAN",
+   "id": "WOTAN",
+   "type": "waypoint",
+   "px": 1568.2,
+   "py": 230,
+   "source": "24SPY",
+   "x": 10099,
+   "y": 7616
+  },
+  {
+   "name": "WAGON",
+   "id": "WAGON",
+   "type": "waypoint",
+   "px": 1714.4,
+   "py": 276.4,
+   "source": "24SPY",
+   "x": 12438,
+   "y": 6874
+  },
+  {
+   "name": "WELLS",
+   "id": "WELLS",
+   "type": "waypoint",
+   "px": 1426.8,
+   "py": 329.8,
+   "source": "24SPY",
+   "x": 7837,
+   "y": 6019
+  },
+  {
+   "name": "SQUID",
+   "id": "SQUID",
+   "type": "waypoint",
+   "px": 1601.8,
+   "py": 332.8,
+   "source": "24SPY",
+   "x": 10637,
+   "y": 5971
+  },
+  {
+   "name": "ZESTA",
+   "id": "ZESTA",
+   "type": "waypoint",
+   "px": 1755.2,
+   "py": 370.4,
+   "source": "24SPY",
+   "x": 13091,
+   "y": 5370
+  },
+  {
+   "name": "TINDR",
+   "id": "TINDR",
+   "type": "waypoint",
+   "px": 1208.2,
+   "py": 383.4,
+   "source": "24SPY",
+   "x": 4339,
+   "y": 5162
+  },
+  {
+   "name": "NOONU",
+   "id": "NOONU",
+   "type": "waypoint",
+   "px": 1493.8,
+   "py": 431,
+   "source": "24SPY",
+   "x": 8909,
+   "y": 4400
+  },
+  {
+   "name": "KELLA",
+   "id": "KELLA",
+   "type": "waypoint",
+   "px": 1569.4,
+   "py": 436.4,
+   "source": "24SPY",
+   "x": 10118,
+   "y": 4314
+  },
+  {
+   "name": "STRAX",
+   "id": "STRAX",
+   "type": "waypoint",
+   "px": 1234.2,
+   "py": 455.8,
+   "source": "24SPY",
+   "x": 4755,
+   "y": 4003
+  },
+  {
+   "name": "SISTA",
+   "id": "SISTA",
+   "type": "waypoint",
+   "px": 1539.6,
+   "py": 521.6,
+   "source": "24SPY",
+   "x": 9642,
+   "y": 2950
+  },
+  {
+   "name": "TALIS",
+   "id": "TALIS",
+   "type": "waypoint",
+   "px": 1441.2,
+   "py": 537.2,
+   "source": "24SPY",
+   "x": 8067,
+   "y": 2701
+  },
+  {
+   "name": "COC",
+   "id": "COC",
+   "type": "vor",
+   "px": 1282.2,
+   "py": 315.6,
+   "source": "24SPY",
+   "x": 5523,
+   "y": 6246
+  },
+  {
+   "name": "PER",
+   "id": "PER",
+   "type": "vor",
+   "px": 1294.4,
+   "py": 408,
+   "source": "24SPY",
+   "x": 5718,
+   "y": 4768
+  },
+  {
+   "name": "BTM",
+   "id": "BTM",
+   "type": "vor",
+   "px": 1418,
+   "py": 421.2,
+   "source": "24SPY",
+   "x": 7696,
+   "y": 4557
+  },
+  {
+   "name": "ORG",
+   "id": "ORG",
+   "type": "vor",
+   "px": 1335,
+   "py": 486.4,
+   "source": "24SPY",
+   "x": 6368,
+   "y": 3514
+  },
+  {
+   "name": "FORIA",
+   "id": "FORIA",
+   "type": "waypoint",
+   "px": 1145.4,
+   "py": 1326.8,
+   "source": "24SPY",
+   "x": 3334,
+   "y": -9933
+  },
+  {
+   "name": "AQWRT",
+   "id": "AQWRT",
+   "type": "waypoint",
+   "px": 1277.4,
+   "py": 1245.6,
+   "source": "24SPY",
+   "x": 5446,
+   "y": -8634
+  },
+  {
+   "name": "FORCE",
+   "id": "FORCE",
+   "type": "waypoint",
+   "px": 1346.4,
+   "py": 1423.4,
+   "source": "24SPY",
+   "x": 6550,
+   "y": -11478
+  },
+  {
+   "name": "GRASS",
+   "id": "GRASS",
+   "type": "waypoint",
+   "px": 1319.2,
+   "py": 1097,
+   "source": "24SPY",
+   "x": 6115,
+   "y": -6256
+  },
+  {
+   "name": "RENTS",
+   "id": "RENTS",
+   "type": "waypoint",
+   "px": 1433,
+   "py": 1048.8,
+   "source": "24SPY",
+   "x": 7936,
+   "y": -5485
+  },
+  {
+   "name": "MASEV",
+   "id": "MASEV",
+   "type": "waypoint",
+   "px": 1363,
+   "py": 1369.6,
+   "source": "24SPY",
+   "x": 6816,
+   "y": -10618
+  },
+  {
+   "name": "JACKI",
+   "id": "JACKI",
+   "type": "waypoint",
+   "px": 1560,
+   "py": 1151,
+   "source": "24SPY",
+   "x": 9968,
+   "y": -7120
+  },
+  {
+   "name": "ALTRS",
+   "id": "ALTRS",
+   "type": "waypoint",
+   "px": 1580.4,
+   "py": 1426.8,
+   "source": "24SPY",
+   "x": 10294,
+   "y": -11533
+  },
+  {
+   "name": "MUONE",
+   "id": "MUONE",
+   "type": "waypoint",
+   "px": 1626.8,
+   "py": 1329.6,
+   "source": "24SPY",
+   "x": 11037,
+   "y": -9978
+  },
+  {
+   "name": "BOBUX",
+   "id": "BOBUX",
+   "type": "waypoint",
+   "px": 1646,
+   "py": 1235.2,
+   "source": "24SPY",
+   "x": 11344,
+   "y": -8467
+  },
+  {
+   "name": "DEBUG",
+   "id": "DEBUG",
+   "type": "waypoint",
+   "px": 1755.6,
+   "py": 1153.2,
+   "source": "24SPY",
+   "x": 13098,
+   "y": -7155
+  },
+  {
+   "name": "JAZZR",
+   "id": "JAZZR",
+   "type": "waypoint",
+   "px": 1753.2,
+   "py": 1329.8,
+   "source": "24SPY",
+   "x": 13059,
+   "y": -9981
+  },
+  {
+   "name": "NUBER",
+   "id": "NUBER",
+   "type": "waypoint",
+   "px": 1875.8,
+   "py": 1255.8,
+   "source": "24SPY",
+   "x": 15021,
+   "y": -8797
+  },
+  {
+   "name": "DIR",
+   "id": "DIR",
+   "type": "vor",
+   "px": 1235.6,
+   "py": 1356.2,
+   "source": "24SPY",
+   "x": 4778,
+   "y": -10403
+  },
+  {
+   "name": "CAN",
+   "id": "CAN",
+   "type": "vor",
+   "px": 1196.2,
+   "py": 1287.4,
+   "source": "24SPY",
+   "x": 4147,
+   "y": -9302
+  },
+  {
+   "name": "LCK",
+   "id": "LCK",
+   "type": "vor",
+   "px": 1366,
+   "py": 1183,
+   "source": "24SPY",
+   "x": 6864,
+   "y": -7632
+  },
+  {
+   "name": "KIN",
+   "id": "KIN",
+   "type": "vor",
+   "px": 1495.2,
+   "py": 1125.8,
+   "source": "24SPY",
+   "x": 8931,
+   "y": -6717
+  },
+  {
+   "name": "PFO",
+   "id": "PFO",
+   "type": "vor",
+   "px": 1505,
+   "py": 1220.6,
+   "source": "24SPY",
+   "x": 9088,
+   "y": -8234
+  },
+  {
+   "name": "HUT",
+   "id": "HUT",
+   "type": "vor",
+   "px": 1497,
+   "py": 1292.2,
+   "source": "24SPY",
+   "x": 8960,
+   "y": -9379
+  },
+  {
+   "name": "CAMEL",
+   "id": "CAMEL",
+   "type": "waypoint",
+   "px": 1357.4,
+   "py": 625,
+   "source": "24SPY",
+   "x": 6726,
+   "y": 1296
+  },
+  {
+   "name": "DUNKS",
+   "id": "DUNKS",
+   "type": "waypoint",
+   "px": 1465.4,
+   "py": 629.4,
+   "source": "24SPY",
+   "x": 8454,
+   "y": 1226
+  },
+  {
+   "name": "ROSMO",
+   "id": "ROSMO",
+   "type": "waypoint",
+   "px": 1641.4,
+   "py": 579.2,
+   "source": "24SPY",
+   "x": 11270,
+   "y": 2029
+  },
+  {
+   "name": "UDMUG",
+   "id": "UDMUG",
+   "type": "waypoint",
+   "px": 1806.2,
+   "py": 514.2,
+   "source": "24SPY",
+   "x": 13907,
+   "y": 3069
+  },
+  {
+   "name": "CYRIL",
+   "id": "CYRIL",
+   "type": "waypoint",
+   "px": 1439.2,
+   "py": 722.6,
+   "source": "24SPY",
+   "x": 8035,
+   "y": -266
+  },
+  {
+   "name": "MORRD",
+   "id": "MORRD",
+   "type": "waypoint",
+   "px": 1806,
+   "py": 686.8,
+   "source": "24SPY",
+   "x": 13904,
+   "y": 307
+  },
+  {
+   "name": "LLIME",
+   "id": "LLIME",
+   "type": "waypoint",
+   "px": 1854,
+   "py": 597.2,
+   "source": "24SPY",
+   "x": 14672,
+   "y": 1741
+  },
+  {
+   "name": "DOGGO",
+   "id": "DOGGO",
+   "type": "waypoint",
+   "px": 1582.6,
+   "py": 819.6,
+   "source": "24SPY",
+   "x": 10330,
+   "y": -1818
+  },
+  {
+   "name": "ABSRS",
+   "id": "ABSRS",
+   "type": "waypoint",
+   "px": 1876.2,
+   "py": 811.4,
+   "source": "24SPY",
+   "x": 15027,
+   "y": -1686
+  },
+  {
+   "name": "BILLO",
+   "id": "BILLO",
+   "type": "waypoint",
+   "px": 1752.4,
+   "py": 875.6,
+   "source": "24SPY",
+   "x": 13046,
+   "y": -2714
+  },
+  {
+   "name": "JUSTY",
+   "id": "JUSTY",
+   "type": "waypoint",
+   "px": 1619,
+   "py": 945,
+   "source": "24SPY",
+   "x": 10912,
+   "y": -3824
+  },
+  {
+   "name": "CHAIN",
+   "id": "CHAIN",
+   "type": "waypoint",
+   "px": 1875,
+   "py": 985.6,
+   "source": "24SPY",
+   "x": 15008,
+   "y": -4474
+  },
+  {
+   "name": "HOT",
+   "id": "HOT",
+   "type": "vor",
+   "px": 1577.8,
+   "py": 651.4,
+   "source": "24SPY",
+   "x": 10253,
+   "y": 874
+  },
+  {
+   "name": "NJF",
+   "id": "NJF",
+   "type": "vor",
+   "px": 1731,
+   "py": 720.6,
+   "source": "24SPY",
+   "x": 12704,
+   "y": -234
+  },
+  {
+   "name": "IZO",
+   "id": "IZO",
+   "type": "vor",
+   "px": 1715.2,
+   "py": 775.4,
+   "source": "24SPY",
+   "x": 12451,
+   "y": -1110
+  },
+  {
+   "name": "DIZ",
+   "id": "DIZ",
+   "type": "vor",
+   "px": 1776.2,
+   "py": 782.4,
+   "source": "24SPY",
+   "x": 13427,
+   "y": -1222
+  },
+  {
+   "name": "TRE",
+   "id": "TRE",
+   "type": "vor",
+   "px": 1569.8,
+   "py": 727.2,
+   "source": "24SPY",
+   "x": 10125,
+   "y": -339
+  },
+  {
+   "name": "DET",
+   "id": "DET",
+   "type": "vor",
+   "px": 1748.8,
+   "py": 973.2,
+   "source": "24SPY",
+   "x": 12989,
+   "y": -4275
+  },
+  {
+   "name": "BULLY",
+   "id": "BULLY",
+   "type": "waypoint",
+   "px": 566.4,
+   "py": 288.2,
+   "source": "24SPY",
+   "x": -5930,
+   "y": 6685
+  },
+  {
+   "name": "FROOT",
+   "id": "FROOT",
+   "type": "waypoint",
+   "px": 470.4,
+   "py": 394.2,
+   "source": "24SPY",
+   "x": -7466,
+   "y": 4989
+  },
+  {
+   "name": "EURAD",
+   "id": "EURAD",
+   "type": "waypoint",
+   "px": 661.2,
+   "py": 424.2,
+   "source": "24SPY",
+   "x": -4413,
+   "y": 4509
+  },
+  {
+   "name": "BOBOS",
+   "id": "BOBOS",
+   "type": "waypoint",
+   "px": 371,
+   "py": 481,
+   "source": "24SPY",
+   "x": -9056,
+   "y": 3600
+  },
+  {
+   "name": "BLANK",
+   "id": "BLANK",
+   "type": "waypoint",
+   "px": 701,
+   "py": 507,
+   "source": "24SPY",
+   "x": -3776,
+   "y": 3184
+  },
+  {
+   "name": "THENR",
+   "id": "THENR",
+   "type": "waypoint",
+   "px": 467.6,
+   "py": 529.2,
+   "source": "24SPY",
+   "x": -7510,
+   "y": 2829
+  },
+  {
+   "name": "ACRES",
+   "id": "ACRES",
+   "type": "waypoint",
+   "px": 300.2,
+   "py": 557.6,
+   "source": "24SPY",
+   "x": -10189,
+   "y": 2374
+  },
+  {
+   "name": "YOUTH",
+   "id": "YOUTH",
+   "type": "waypoint",
+   "px": 579,
+   "py": 584.2,
+   "source": "24SPY",
+   "x": -5728,
+   "y": 1949
+  },
+  {
+   "name": "UWAIS",
+   "id": "UWAIS",
+   "type": "waypoint",
+   "px": 223.6,
+   "py": 626.2,
+   "source": "24SPY",
+   "x": -11414,
+   "y": 1277
+  },
+  {
+   "name": "EZYDB",
+   "id": "EZYDB",
+   "type": "waypoint",
+   "px": 706.8,
+   "py": 649,
+   "source": "24SPY",
+   "x": -3683,
+   "y": 912
+  },
+  {
+   "name": "FRANK",
+   "id": "FRANK",
+   "type": "waypoint",
+   "px": 232,
+   "py": 736.8,
+   "source": "24SPY",
+   "x": -11280,
+   "y": -493
+  },
+  {
+   "name": "CELAR",
+   "id": "CELAR",
+   "type": "waypoint",
+   "px": 502.8,
+   "py": 783.6,
+   "source": "24SPY",
+   "x": -6947,
+   "y": -1242
+  },
+  {
+   "name": "THACC",
+   "id": "THACC",
+   "type": "waypoint",
+   "px": 231,
+   "py": 858,
+   "source": "24SPY",
+   "x": -11296,
+   "y": -2432
+  },
+  {
+   "name": "SHREK",
+   "id": "SHREK",
+   "type": "waypoint",
+   "px": 366.8,
+   "py": 868.6,
+   "source": "24SPY",
+   "x": -9123,
+   "y": -2602
+  },
+  {
+   "name": "SPACE",
+   "id": "SPACE",
+   "type": "waypoint",
+   "px": 509.6,
+   "py": 896,
+   "source": "24SPY",
+   "x": -6838,
+   "y": -3040
+  },
+  {
+   "name": "GOL",
+   "id": "GOL",
+   "type": "vor",
+   "px": 337.6,
+   "py": 677,
+   "source": "24SPY",
+   "x": -9590,
+   "y": 464
+  },
+  {
+   "name": "GVK",
+   "id": "GVK",
+   "type": "vor",
+   "px": 404.6,
+   "py": 664,
+   "source": "24SPY",
+   "x": -8518,
+   "y": 672
+  },
+  {
+   "name": "HAW",
+   "id": "HAW",
+   "type": "vor",
+   "px": 466.6,
+   "py": 625.8,
+   "source": "24SPY",
+   "x": -7526,
+   "y": 1283
+  },
+  {
+   "name": "HACKE",
+   "id": "HACKE",
+   "type": "waypoint",
+   "px": 251.8,
+   "py": 1013.6,
+   "source": "24SPY",
+   "x": -10963,
+   "y": -4922
+  },
+  {
+   "name": "GEORG",
+   "id": "GEORG",
+   "type": "waypoint",
+   "px": 379.4,
+   "py": 1050,
+   "source": "24SPY",
+   "x": -8922,
+   "y": -5504
+  },
+  {
+   "name": "SEEKS",
+   "id": "SEEKS",
+   "type": "waypoint",
+   "px": 512.8,
+   "py": 1093.4,
+   "source": "24SPY",
+   "x": -6787,
+   "y": -6198
+  },
+  {
+   "name": "HECKS",
+   "id": "HECKS",
+   "type": "waypoint",
+   "px": 220.4,
+   "py": 1154.6,
+   "source": "24SPY",
+   "x": -11466,
+   "y": -7178
+  },
+  {
+   "name": "PACKT",
+   "id": "PACKT",
+   "type": "waypoint",
+   "px": 328.2,
+   "py": 1184,
+   "source": "24SPY",
+   "x": -9741,
+   "y": -7648
+  },
+  {
+   "name": "STACK",
+   "id": "STACK",
+   "type": "waypoint",
+   "px": 470.6,
+   "py": 1233.8,
+   "source": "24SPY",
+   "x": -7462,
+   "y": -8445
+  },
+  {
+   "name": "ALDER",
+   "id": "ALDER",
+   "type": "waypoint",
+   "px": 643.8,
+   "py": 1200.8,
+   "source": "24SPY",
+   "x": -4691,
+   "y": -7917
+  },
+  {
+   "name": "WASTE",
+   "id": "WASTE",
+   "type": "waypoint",
+   "px": 319.4,
+   "py": 1303.8,
+   "source": "24SPY",
+   "x": -9882,
+   "y": -9565
+  },
+  {
+   "name": "HOGGS",
+   "id": "HOGGS",
+   "type": "waypoint",
+   "px": 622.4,
+   "py": 1291,
+   "source": "24SPY",
+   "x": -5034,
+   "y": -9360
+  },
+  {
+   "name": "ROBUX",
+   "id": "ROBUX",
+   "type": "waypoint",
+   "px": 556.8,
+   "py": 1406.4,
+   "source": "24SPY",
+   "x": -6083,
+   "y": -11206
+  },
+  {
+   "name": "KRT",
+   "id": "KRT",
+   "type": "vor",
+   "px": 293.6,
+   "py": 1074.6,
+   "source": "24SPY",
+   "x": -10294,
+   "y": -5898
+  },
+  {
+   "name": "SAU",
+   "id": "SAU",
+   "type": "vor",
+   "px": 370.2,
+   "py": 1112.4,
+   "source": "24SPY",
+   "x": -9069,
+   "y": -6502
+  },
+  {
+   "name": "BAR",
+   "id": "BAR",
+   "type": "vor",
+   "px": 492,
+   "py": 1156.6,
+   "source": "24SPY",
+   "x": -7120,
+   "y": -7210
+  },
+  {
+   "name": "GERLD",
+   "id": "GERLD",
+   "type": "waypoint",
+   "px": 806.8,
+   "py": 491.8,
+   "source": "24SPY",
+   "x": -2083,
+   "y": 3427
+  },
+  {
+   "name": "RENDR",
+   "id": "RENDR",
+   "type": "waypoint",
+   "px": 868.6,
+   "py": 505.4,
+   "source": "24SPY",
+   "x": -1094,
+   "y": 3210
+  },
+  {
+   "name": "JOOPY",
+   "id": "JOOPY",
+   "type": "waypoint",
+   "px": 1014,
+   "py": 490.8,
+   "source": "24SPY",
+   "x": 1232,
+   "y": 3443
+  },
+  {
+   "name": "PROBE",
+   "id": "PROBE",
+   "type": "waypoint",
+   "px": 930.2,
+   "py": 560.8,
+   "source": "24SPY",
+   "x": -109,
+   "y": 2323
+  },
+  {
+   "name": "DINER",
+   "id": "DINER",
+   "type": "waypoint",
+   "px": 1105.4,
+   "py": 569,
+   "source": "24SPY",
+   "x": 2694,
+   "y": 2192
+  },
+  {
+   "name": "WELSH",
+   "id": "WELSH",
+   "type": "waypoint",
+   "px": 867.6,
+   "py": 646.6,
+   "source": "24SPY",
+   "x": -1110,
+   "y": 950
+  },
+  {
+   "name": "INDEX",
+   "id": "INDEX",
+   "type": "waypoint",
+   "px": 951.2,
+   "py": 700.6,
+   "source": "24SPY",
+   "x": 227,
+   "y": 86
+  },
+  {
+   "name": "GAVIN",
+   "id": "GAVIN",
+   "type": "waypoint",
+   "px": 1140.6,
+   "py": 730,
+   "source": "24SPY",
+   "x": 3258,
+   "y": -384
+  },
+  {
+   "name": "SILVA",
+   "id": "SILVA",
+   "type": "waypoint",
+   "px": 1309.4,
+   "py": 733.2,
+   "source": "24SPY",
+   "x": 5958,
+   "y": -435
+  },
+  {
+   "name": "OCEEN",
+   "id": "OCEEN",
+   "type": "waypoint",
+   "px": 1220,
+   "py": 784.8,
+   "source": "24SPY",
+   "x": 4528,
+   "y": -1261
+  },
+  {
+   "name": "ROM",
+   "id": "ROM",
+   "type": "vor",
+   "px": 1185.6,
+   "py": 557.8,
+   "source": "24SPY",
+   "x": 3978,
+   "y": 2371
+  },
+  {
+   "name": "RES",
+   "id": "RES",
+   "type": "vor",
+   "px": 1045.6,
+   "py": 652.6,
+   "source": "24SPY",
+   "x": 1738,
+   "y": 854
+  },
+  {
+   "name": "VOX",
+   "id": "VOX",
+   "type": "vor",
+   "px": 1223.8,
+   "py": 648,
+   "source": "24SPY",
+   "x": 4589,
+   "y": 928
+  },
+  {
+   "name": "ANYMS",
+   "id": "ANYMS",
+   "type": "waypoint",
+   "px": 1266.4,
+   "py": 977.8,
+   "source": "24SPY",
+   "x": 5270,
+   "y": -4349
+  },
+  {
+   "name": "CAWZE",
+   "id": "CAWZE",
+   "type": "waypoint",
+   "px": 1334.2,
+   "py": 828.4,
+   "source": "24SPY",
+   "x": 6355,
+   "y": -1958
+  },
+  {
+   "name": "CLR",
+   "id": "CLR",
+   "type": "vor",
+   "px": 1354.2,
+   "py": 931.6,
+   "source": "24SPY",
+   "x": 6675,
+   "y": -3610
+  },
+  {
+   "name": "DEL",
+   "id": "DEL",
+   "type": "vor",
+   "px": 1471,
+   "py": 881.4,
+   "source": "24SPY",
+   "x": 8544,
+   "y": -2806
+  },
+  {
+   "name": "DLREY",
+   "id": "DLREY",
+   "type": "waypoint",
+   "px": 940.6,
+   "py": 1082.4,
+   "source": "24SPY",
+   "x": 58,
+   "y": -6022
+  },
+  {
+   "name": "DOCKR",
+   "id": "DOCKR",
+   "type": "waypoint",
+   "px": 948.6,
+   "py": 1096.8,
+   "source": "24SPY",
+   "x": 186,
+   "y": -6253
+  },
+  {
+   "name": "ALOHA",
+   "id": "ALOHA",
+   "type": "waypoint",
+   "px": 801,
+   "py": 1077,
+   "source": "24SPY",
+   "x": -2176,
+   "y": -5936
+  },
+  {
+   "name": "QURAN",
+   "id": "QURAN",
+   "type": "waypoint",
+   "px": 823.8,
+   "py": 1127.6,
+   "source": "24SPY",
+   "x": -1811,
+   "y": -6746
+  },
+  {
+   "name": "DARRK",
+   "id": "DARRK",
+   "type": "waypoint",
+   "px": 722.8,
+   "py": 1047.2,
+   "source": "24SPY",
+   "x": -3427,
+   "y": -5459
+  },
+  {
+   "name": "DINTY",
+   "id": "DINTY",
+   "type": "waypoint",
+   "px": 599.4,
+   "py": 1030,
+   "source": "24SPY",
+   "x": -5402,
+   "y": -5184
+  },
+  {
+   "name": "RIZIN",
+   "id": "RIZIN",
+   "type": "waypoint",
+   "px": 586,
+   "py": 959,
+   "source": "24SPY",
+   "x": -5616,
+   "y": -4048
+  },
+  {
+   "name": "NKITA",
+   "id": "NKITA",
+   "type": "waypoint",
+   "px": 1035,
+   "py": 634,
+   "source": "24SPY",
+   "x": 1568,
+   "y": 1152
+  },
+  {
+   "name": "DAALE",
+   "id": "DAALE",
+   "type": "waypoint",
+   "px": 850,
+   "py": 1092,
+   "source": "24SPY",
+   "x": -1392,
+   "y": -6176
+  },
+  {
+   "name": "SKYDV",
+   "id": "SKYDV",
+   "type": "waypoint",
+   "px": 823.8,
+   "py": 727,
+   "source": "24SPY",
+   "x": -1811,
+   "y": -336
+  },
+  {
+   "name": "MDWAY",
+   "id": "MDWAY",
+   "type": "waypoint",
+   "px": 954.6,
+   "py": 620.6,
+   "source": "24SPY",
+   "x": 282,
+   "y": 1366
+  },
+  {
+   "name": "FABRA",
+   "id": "FABRA",
+   "type": "waypoint",
+   "px": 890.8,
+   "py": 1052.6,
+   "source": "24SPY",
+   "x": -739,
+   "y": -5546
+  },
+  {
+   "name": "HIIPR",
+   "id": "HIIPR",
+   "type": "waypoint",
+   "px": 901.4,
+   "py": 1055.4,
+   "source": "24SPY",
+   "x": -570,
+   "y": -5590
+  },
+  {
+   "name": "SHAEF",
+   "id": "SHAEF",
+   "type": "waypoint",
+   "px": 848.2,
+   "py": 1140.8,
+   "source": "24SPY",
+   "x": -1421,
+   "y": -6957
+  },
+  {
+   "name": "PEVEE",
+   "id": "PEVEE",
+   "type": "waypoint",
+   "px": 907.8,
+   "py": 1240.8,
+   "source": "24SPY",
+   "x": -467,
+   "y": -8557
+  },
+  {
+   "name": "HOLTZ",
+   "id": "HOLTZ",
+   "type": "waypoint",
+   "px": 957,
+   "py": 1240.2,
+   "source": "24SPY",
+   "x": 320,
+   "y": -8547
+  },
+  {
+   "name": "OSHNN",
+   "id": "OSHNN",
+   "type": "waypoint",
+   "px": 1002.6,
+   "py": 1240,
+   "source": "24SPY",
+   "x": 1050,
+   "y": -8544
+  },
+  {
+   "name": "CAHIL",
+   "id": "CAHIL",
+   "type": "waypoint",
+   "px": 1042.4,
+   "py": 1126.4,
+   "source": "24SPY",
+   "x": 1686,
+   "y": -6726
+  },
+  {
+   "name": "ZOOMM",
+   "id": "ZOOMM",
+   "type": "waypoint",
+   "px": 1056.2,
+   "py": 1078.8,
+   "source": "24SPY",
+   "x": 1907,
+   "y": -5965
+  },
+  {
+   "name": "SEEBY",
+   "id": "SEEBY",
+   "type": "waypoint",
+   "px": 1092.4,
+   "py": 1022.6,
+   "source": "24SPY",
+   "x": 2486,
+   "y": -5066
+  },
+  {
+   "name": "ARCUS",
+   "id": "ARCUS",
+   "type": "waypoint",
+   "px": 1178.6,
+   "py": 871.2,
+   "source": "24SPY",
+   "x": 3866,
+   "y": -2643
+  },
+  {
+   "name": "GOOSE",
+   "id": "GOOSE",
+   "type": "waypoint",
+   "px": 1359.2,
+   "py": 742.6,
+   "source": "24SPY",
+   "x": 6755,
+   "y": -586
+  },
+  {
+   "name": "WEILR",
+   "id": "WEILR",
+   "type": "waypoint",
+   "px": 963,
+   "py": 1133,
+   "source": "24SPY",
+   "x": 416,
+   "y": -6832
+  },
+  {
+   "name": "HAYNK",
+   "id": "HAYNK",
+   "type": "waypoint",
+   "px": 951.6,
+   "py": 1162.4,
+   "source": "24SPY",
+   "x": 234,
+   "y": -7302
+  },
+  {
+   "name": "MDWST",
+   "id": "MDWST",
+   "type": "waypoint",
+   "px": 1079.6,
+   "py": 1049.2,
+   "source": "24SPY",
+   "x": 2282,
+   "y": -5491
+  },
+  {
+   "name": "MJSTY",
+   "id": "MJSTY",
+   "type": "waypoint",
+   "px": 1117.2,
+   "py": 896.4,
+   "source": "24SPY",
+   "x": 2883,
+   "y": -3046
+  },
+  {
+   "name": "WNNDY",
+   "id": "WNNDY",
+   "type": "waypoint",
+   "px": 1139,
+   "py": 842.4,
+   "source": "24SPY",
+   "x": 3232,
+   "y": -2182
+  },
+  {
+   "name": "GREEK",
+   "id": "GREEK",
+   "type": "waypoint",
+   "px": 1163.4,
+   "py": 746,
+   "source": "24SPY",
+   "x": 3622,
+   "y": -640
+  },
+  {
+   "name": "FISSK",
+   "id": "FISSK",
+   "type": "waypoint",
+   "px": 1195.6,
+   "py": 929.2,
+   "source": "24SPY",
+   "x": 4138,
+   "y": -3571
+  },
+  {
+   "name": "COTAF",
+   "id": "COTAF",
+   "type": "waypoint",
+   "px": 1174.4,
+   "py": 938.2,
+   "source": "24SPY",
+   "x": 3798,
+   "y": -3715
+  },
+  {
+   "name": "BACHE",
+   "id": "BACHE",
+   "type": "waypoint",
+   "px": 1149.4,
+   "py": 948.2,
+   "source": "24SPY",
+   "x": 3398,
+   "y": -3875
+  },
+  {
+   "name": "PAYNZ",
+   "id": "PAYNZ",
+   "type": "waypoint",
+   "px": 1180.2,
+   "py": 929.2,
+   "source": "24SPY",
+   "x": 3891,
+   "y": -3571
+  },
+  {
+   "name": "DUNES",
+   "id": "DUNES",
+   "type": "waypoint",
+   "px": 1160,
+   "py": 937.4,
+   "source": "24SPY",
+   "x": 3568,
+   "y": -3702
+  },
+  {
+   "name": "ROCKY",
+   "id": "ROCKY",
+   "type": "waypoint",
+   "px": 1188.8,
+   "py": 920.6,
+   "source": "24SPY",
+   "x": 4029,
+   "y": -3434
+  },
+  {
+   "name": "TORUS",
+   "id": "TORUS",
+   "type": "waypoint",
+   "px": 1170.4,
+   "py": 929,
+   "source": "24SPY",
+   "x": 3734,
+   "y": -3568
+  },
+  {
+   "name": "BRISK",
+   "id": "BRISK",
+   "type": "waypoint",
+   "px": 1145,
+   "py": 939.8,
+   "source": "24SPY",
+   "x": 3328,
+   "y": -3741
+  },
+  {
+   "name": "TIMSE",
+   "id": "TIMSE",
+   "type": "waypoint",
+   "px": 874,
+   "py": 1063,
+   "source": "24SPY",
+   "x": -1008,
+   "y": -5712
+  },
+  {
+   "name": "FUMBL",
+   "id": "FUMBL",
+   "type": "waypoint",
+   "px": 946.8,
+   "py": 1032.2,
+   "source": "24SPY",
+   "x": 157,
+   "y": -5219
+  },
+  {
+   "name": "TURKA",
+   "id": "TURKA",
+   "type": "waypoint",
+   "px": 941.4,
+   "py": 1030.2,
+   "source": "24SPY",
+   "x": 70,
+   "y": -5187
+  },
+  {
+   "name": "DIGGY",
+   "id": "DIGGY",
+   "type": "waypoint",
+   "px": 952.6,
+   "py": 1025.6,
+   "source": "24SPY",
+   "x": 250,
+   "y": -5114
+  },
+  {
+   "name": "OTTES",
+   "id": "OTTES",
+   "type": "waypoint",
+   "px": 884,
+   "py": 1047.8,
+   "source": "24SPY",
+   "x": -848,
+   "y": -5469
+  },
+  {
+   "name": "GUPPI",
+   "id": "GUPPI",
+   "type": "waypoint",
+   "px": 924.8,
+   "py": 1032.4,
+   "source": "24SPY",
+   "x": -195,
+   "y": -5222
+  },
+  {
+   "name": "REEBO",
+   "id": "REEBO",
+   "type": "waypoint",
+   "px": 943.8,
+   "py": 1025,
+   "source": "24SPY",
+   "x": 109,
+   "y": -5104
+  },
+  {
+   "name": "LAAMP",
+   "id": "LAAMP",
+   "type": "waypoint",
+   "px": 725.2,
+   "py": 901.4,
+   "source": "24SPY",
+   "x": -3389,
+   "y": -3126
+  },
+  {
+   "name": "POPPY",
+   "id": "POPPY",
+   "type": "waypoint",
+   "px": 1073.4,
+   "py": 878.4,
+   "source": "24SPY",
+   "x": 2182,
+   "y": -2758
+  },
+  {
+   "name": "SWEET",
+   "id": "SWEET",
+   "type": "waypoint",
+   "px": 1000.4,
+   "py": 899.8,
+   "source": "24SPY",
+   "x": 1014,
+   "y": -3101
+  },
+  {
+   "name": "NARXX",
+   "id": "NARXX",
+   "type": "waypoint",
+   "px": 1195.4,
+   "py": 655,
+   "source": "24SPY",
+   "x": 4134,
+   "y": 816
+  },
+  {
+   "name": "BRDGE",
+   "id": "BRDGE",
+   "type": "waypoint",
+   "px": 795,
+   "py": 922.6,
+   "source": "24SPY",
+   "x": -2272,
+   "y": -3466
+  },
+  {
+   "name": "ALISO",
+   "id": "ALISO",
+   "type": "waypoint",
+   "px": 790.4,
+   "py": 1022.8,
+   "source": "24SPY",
+   "x": -2346,
+   "y": -5069
+  },
+  {
+   "name": "SURGE",
+   "id": "SURGE",
+   "type": "waypoint",
+   "px": 1042.8,
+   "py": 652.6,
+   "source": "24SPY",
+   "x": 1693,
+   "y": 854
+  },
+  {
+   "name": "PMPKN",
+   "id": "PMPKN",
+   "type": "waypoint",
+   "px": 1252.6,
+   "py": 1068.6,
+   "source": "24SPY",
+   "x": 5050,
+   "y": -5802
+  },
+  {
+   "name": "IRFD TMA",
+   "id": "IRFD_TMA",
+   "type": "TMA",
+   "x": 1514,
+   "y": -4835,
+   "px": 1031.7,
+   "py": 1008.2,
+   "outline": [
+    [
+     2275,
+     -8000
+    ],
+    [
+     5155,
+     -6627
+    ],
+    [
+     4950,
+     -5469
+    ],
+    [
+     4842,
+     -4858
+    ],
+    [
+     4422,
+     -3427
+    ],
+    [
+     3917,
+     -2547
+    ],
+    [
+     3350,
+     -1565
+    ],
+    [
+     -966,
+     -397
+    ],
+    [
+     -973,
+     -2758
+    ],
+    [
+     -1373,
+     -3779
+    ],
+    [
+     -1568,
+     -3779
+    ],
+    [
+     -1795,
+     -4269
+    ],
+    [
+     -1270,
+     -4461
+    ],
+    [
+     -1280,
+     -8707
+    ],
+    [
+     2272,
+     -8714
+    ],
+    [
+     2272,
+     -8000
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "ITKO TMA",
+   "id": "ITKO_TMA",
+   "type": "TMA",
+   "x": 84,
+   "y": 8373,
+   "px": 942.3,
+   "py": 182.7,
+   "outline": [
+    [
+     -3366,
+     10298
+    ],
+    [
+     -1354,
+     10294
+    ],
+    [
+     -563,
+     9837
+    ],
+    [
+     234,
+     9837
+    ],
+    [
+     1254,
+     9040
+    ],
+    [
+     2282,
+     9037
+    ],
+    [
+     3178,
+     8150
+    ],
+    [
+     3174,
+     6419
+    ],
+    [
+     2317,
+     5805
+    ],
+    [
+     595,
+     5411
+    ],
+    [
+     -3373,
+     6054
+    ],
+    [
+     -3366,
+     10298
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IDCS TMA",
+   "id": "IDCS_TMA",
+   "type": "TMA",
+   "x": 566,
+   "y": 10222,
+   "px": 972.4,
+   "py": 67.1,
+   "outline": [
+    [
+     -1354,
+     10294
+    ],
+    [
+     -563,
+     9837
+    ],
+    [
+     234,
+     9837
+    ],
+    [
+     1254,
+     9040
+    ],
+    [
+     2282,
+     9037
+    ],
+    [
+     1494,
+     9834
+    ],
+    [
+     2506,
+     10288
+    ],
+    [
+     2509,
+     11875
+    ],
+    [
+     -1350,
+     11882
+    ],
+    [
+     -1354,
+     10294
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IMLR TMA",
+   "id": "IMLR_TMA",
+   "type": "TMA",
+   "x": -3043,
+   "y": -3163,
+   "px": 746.8,
+   "py": 903.7,
+   "outline": [
+    [
+     -966,
+     -397
+    ],
+    [
+     -973,
+     -2758
+    ],
+    [
+     -1373,
+     -3779
+    ],
+    [
+     -1568,
+     -3779
+    ],
+    [
+     -1795,
+     -4269
+    ],
+    [
+     -3613,
+     -5203
+    ],
+    [
+     -4784,
+     -6352
+    ],
+    [
+     -5590,
+     -5590
+    ],
+    [
+     -5590,
+     -4653
+    ],
+    [
+     -5581,
+     -1123
+    ],
+    [
+     -3712,
+     342
+    ],
+    [
+     -966,
+     -397
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IGAR TMA",
+   "id": "IGAR_TMA",
+   "type": "TMA",
+   "x": -2754,
+   "y": -6048,
+   "px": 764.9,
+   "py": 1084,
+   "outline": [
+    [
+     -1795,
+     -4269
+    ],
+    [
+     -3613,
+     -5203
+    ],
+    [
+     -4784,
+     -6352
+    ],
+    [
+     -3747,
+     -7344
+    ],
+    [
+     -3747,
+     -8240
+    ],
+    [
+     -1277,
+     -8243
+    ],
+    [
+     -1270,
+     -4461
+    ],
+    [
+     -1795,
+     -4269
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "ILAR TMA",
+   "id": "ILAR_TMA",
+   "type": "TMA",
+   "x": 5529,
+   "y": -7655,
+   "px": 1282.6,
+   "py": 1184.4,
+   "outline": [
+    [
+     2272,
+     -9814
+    ],
+    [
+     3264,
+     -9123
+    ],
+    [
+     4851,
+     -9126
+    ],
+    [
+     7123,
+     -8298
+    ],
+    [
+     8259,
+     -7885
+    ],
+    [
+     8262,
+     -7203
+    ],
+    [
+     8832,
+     -6070
+    ],
+    [
+     8835,
+     -4426
+    ],
+    [
+     4950,
+     -5469
+    ],
+    [
+     5155,
+     -6627
+    ],
+    [
+     2275,
+     -8000
+    ],
+    [
+     2272,
+     -9814
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IPAP TMA",
+   "id": "IPAP_TMA",
+   "type": "TMA",
+   "x": 9057,
+   "y": -8568,
+   "px": 1503,
+   "py": 1241.5,
+   "outline": [
+    [
+     7123,
+     -8298
+    ],
+    [
+     8259,
+     -7885
+    ],
+    [
+     8262,
+     -7203
+    ],
+    [
+     8832,
+     -6070
+    ],
+    [
+     9965,
+     -6074
+    ],
+    [
+     9962,
+     -7117
+    ],
+    [
+     11341,
+     -7120
+    ],
+    [
+     11338,
+     -8435
+    ],
+    [
+     11034,
+     -9949
+    ],
+    [
+     10285,
+     -11488
+    ],
+    [
+     8589,
+     -11485
+    ],
+    [
+     8592,
+     -10384
+    ],
+    [
+     8938,
+     -9702
+    ],
+    [
+     8938,
+     -8794
+    ],
+    [
+     8259,
+     -8794
+    ],
+    [
+     7123,
+     -8563
+    ],
+    [
+     7123,
+     -8298
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IIAB TMA",
+   "id": "IIAB_TMA",
+   "type": "TMA",
+   "x": 5992,
+   "y": -9813,
+   "px": 1311.5,
+   "py": 1319.3,
+   "outline": [
+    [
+     2269,
+     -9814
+    ],
+    [
+     2269,
+     -10531
+    ],
+    [
+     4851,
+     -11478
+    ],
+    [
+     6550,
+     -11482
+    ],
+    [
+     8589,
+     -11485
+    ],
+    [
+     8592,
+     -10384
+    ],
+    [
+     8938,
+     -9702
+    ],
+    [
+     8938,
+     -8794
+    ],
+    [
+     8259,
+     -8794
+    ],
+    [
+     7123,
+     -8563
+    ],
+    [
+     7123,
+     -8298
+    ],
+    [
+     4851,
+     -9126
+    ],
+    [
+     3264,
+     -9123
+    ],
+    [
+     2269,
+     -9814
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IPPH TMA",
+   "id": "IPPH_TMA",
+   "type": "TMA",
+   "x": 6102,
+   "y": 4358,
+   "px": 1318.4,
+   "py": 433.6,
+   "outline": [
+    [
+     3811,
+     6298
+    ],
+    [
+     5520,
+     6294
+    ],
+    [
+     7834,
+     6045
+    ],
+    [
+     8902,
+     4979
+    ],
+    [
+     8902,
+     3904
+    ],
+    [
+     7280,
+     1654
+    ],
+    [
+     5952,
+     998
+    ],
+    [
+     5197,
+     3190
+    ],
+    [
+     3808,
+     3920
+    ],
+    [
+     3811,
+     6298
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IZOL TMA",
+   "id": "IZOL_TMA",
+   "type": "TMA",
+   "x": 11405,
+   "y": -465,
+   "px": 1649.8,
+   "py": 735.1,
+   "outline": [
+    [
+     7984,
+     -1149
+    ],
+    [
+     9878,
+     -1344
+    ],
+    [
+     9789,
+     -1955
+    ],
+    [
+     9786,
+     -2406
+    ],
+    [
+     10902,
+     -3824
+    ],
+    [
+     12816,
+     -3827
+    ],
+    [
+     14042,
+     -3123
+    ],
+    [
+     15082,
+     -2086
+    ],
+    [
+     15085,
+     48
+    ],
+    [
+     14672,
+     1776
+    ],
+    [
+     13840,
+     1917
+    ],
+    [
+     12061,
+     1920
+    ],
+    [
+     11322,
+     3008
+    ],
+    [
+     10474,
+     2445
+    ],
+    [
+     11456,
+     963
+    ],
+    [
+     10659,
+     282
+    ],
+    [
+     10432,
+     -285
+    ],
+    [
+     8442,
+     -48
+    ],
+    [
+     7984,
+     -1149
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "ISCM TMA",
+   "id": "ISCM_TMA",
+   "type": "TMA",
+   "x": 10044,
+   "y": 1137,
+   "px": 1564.7,
+   "py": 634.9,
+   "outline": [
+    [
+     10474,
+     2445
+    ],
+    [
+     9274,
+     1648
+    ],
+    [
+     9142,
+     1648
+    ],
+    [
+     8442,
+     -48
+    ],
+    [
+     10429,
+     -285
+    ],
+    [
+     10659,
+     282
+    ],
+    [
+     11456,
+     963
+    ],
+    [
+     10474,
+     2445
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IGRV TMA",
+   "id": "IGRV_TMA",
+   "type": "TMA",
+   "x": -8395,
+   "y": 364,
+   "px": 412.3,
+   "py": 683.3,
+   "outline": [
+    [
+     -5584,
+     -1123
+    ],
+    [
+     -6950,
+     -1226
+    ],
+    [
+     -11286,
+     -1216
+    ],
+    [
+     -11286,
+     -483
+    ],
+    [
+     -11418,
+     1261
+    ],
+    [
+     -10182,
+     2394
+    ],
+    [
+     -7523,
+     2845
+    ],
+    [
+     -5741,
+     1946
+    ],
+    [
+     -5584,
+     -1123
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "ISAU TMA",
+   "id": "ISAU_TMA",
+   "type": "TMA",
+   "x": -7334,
+   "y": -5898,
+   "px": 478.6,
+   "py": 1074.6,
+   "outline": [
+    [
+     -4784,
+     -6352
+    ],
+    [
+     -6893,
+     -8426
+    ],
+    [
+     -11462,
+     -8419
+    ],
+    [
+     -11453,
+     -3693
+    ],
+    [
+     -8115,
+     -3699
+    ],
+    [
+     -5590,
+     -4653
+    ],
+    [
+     -5590,
+     -5590
+    ],
+    [
+     -4784,
+     -6352
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IBTH TMA",
+   "id": "IBTH_TMA",
+   "type": "TMA",
+   "x": 2417,
+   "y": 1179,
+   "px": 1088.1,
+   "py": 632.3,
+   "outline": [
+    [
+     1203,
+     3200
+    ],
+    [
+     5197,
+     3190
+    ],
+    [
+     5952,
+     998
+    ],
+    [
+     4362,
+     -1565
+    ],
+    [
+     3350,
+     -1565
+    ],
+    [
+     -966,
+     -397
+    ],
+    [
+     -963,
+     2371
+    ],
+    [
+     1203,
+     3200
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IRFD FIR",
+   "id": "IRFD_FIR",
+   "type": "FIR",
+   "x": 789,
+   "y": -6349,
+   "px": 986.3,
+   "py": 1102.8,
+   "outline": [
+    [
+     2262,
+     -14230
+    ],
+    [
+     2275,
+     -8000
+    ],
+    [
+     5155,
+     -6627
+    ],
+    [
+     4950,
+     -5469
+    ],
+    [
+     4842,
+     -4858
+    ],
+    [
+     4422,
+     -3427
+    ],
+    [
+     3917,
+     -2547
+    ],
+    [
+     3350,
+     -1565
+    ],
+    [
+     -3712,
+     342
+    ],
+    [
+     -5581,
+     -1123
+    ],
+    [
+     -5590,
+     -5590
+    ],
+    [
+     -3747,
+     -7344
+    ],
+    [
+     -3760,
+     -14221
+    ],
+    [
+     2262,
+     -14230
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "ISKP FIR",
+   "id": "ISKP_FIR",
+   "type": "FIR",
+   "x": 7166,
+   "y": -3197,
+   "px": 1384.9,
+   "py": 905.8,
+   "outline": [
+    [
+     4950,
+     -5469
+    ],
+    [
+     4842,
+     -4858
+    ],
+    [
+     4422,
+     -3427
+    ],
+    [
+     3917,
+     -2547
+    ],
+    [
+     6893,
+     -1536
+    ],
+    [
+     7984,
+     -1149
+    ],
+    [
+     9878,
+     -1344
+    ],
+    [
+     9789,
+     -1955
+    ],
+    [
+     9286,
+     -2480
+    ],
+    [
+     9379,
+     -3930
+    ],
+    [
+     9696,
+     -4198
+    ],
+    [
+     4950,
+     -5469
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "ISAU FIR",
+   "id": "ISAU_FIR",
+   "type": "FIR",
+   "x": -7719,
+   "y": -6321,
+   "px": 454.6,
+   "py": 1101,
+   "outline": [
+    [
+     -12163,
+     -3133
+    ],
+    [
+     -8691,
+     -3485
+    ],
+    [
+     -5590,
+     -4653
+    ],
+    [
+     -5581,
+     -1123
+    ],
+    [
+     -5590,
+     -5590
+    ],
+    [
+     -3747,
+     -7344
+    ],
+    [
+     -3760,
+     -14221
+    ],
+    [
+     -12182,
+     -14205
+    ],
+    [
+     -12163,
+     -3133
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "ILAR FIR",
+   "id": "ILAR_FIR",
+   "type": "FIR",
+   "x": 7489,
+   "y": -8661,
+   "px": 1405.1,
+   "py": 1247.3,
+   "outline": [
+    [
+     2262,
+     -14230
+    ],
+    [
+     2275,
+     -8000
+    ],
+    [
+     5155,
+     -6627
+    ],
+    [
+     4950,
+     -5469
+    ],
+    [
+     9696,
+     -4198
+    ],
+    [
+     10669,
+     -5040
+    ],
+    [
+     15075,
+     -5898
+    ],
+    [
+     15059,
+     -14256
+    ],
+    [
+     2262,
+     -14230
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IGRV FIR",
+   "id": "IGRV_FIR",
+   "type": "FIR",
+   "x": -7634,
+   "y": 1532,
+   "px": 459.9,
+   "py": 610.3,
+   "outline": [
+    [
+     -12163,
+     -3133
+    ],
+    [
+     -8691,
+     -3485
+    ],
+    [
+     -5590,
+     -4653
+    ],
+    [
+     -5581,
+     -1123
+    ],
+    [
+     -3712,
+     342
+    ],
+    [
+     -2762,
+     2906
+    ],
+    [
+     -5910,
+     13027
+    ],
+    [
+     -12131,
+     13037
+    ],
+    [
+     -12163,
+     -3133
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "ITKO FIR",
+   "id": "ITKO_FIR",
+   "type": "FIR",
+   "x": 67,
+   "y": 8300,
+   "px": 941.2,
+   "py": 187.3,
+   "outline": [
+    [
+     3824,
+     13008
+    ],
+    [
+     3808,
+     3920
+    ],
+    [
+     -2384,
+     3930
+    ],
+    [
+     -2762,
+     2906
+    ],
+    [
+     -5910,
+     13027
+    ],
+    [
+     3824,
+     13008
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IPPH FIR",
+   "id": "IPPH_FIR",
+   "type": "FIR",
+   "x": 9565,
+   "y": 4723,
+   "px": 1534.8,
+   "py": 410.8,
+   "outline": [
+    [
+     15091,
+     3837
+    ],
+    [
+     13261,
+     3866
+    ],
+    [
+     11322,
+     3005
+    ],
+    [
+     9274,
+     1648
+    ],
+    [
+     7283,
+     1654
+    ],
+    [
+     5952,
+     998
+    ],
+    [
+     5197,
+     3190
+    ],
+    [
+     3808,
+     3920
+    ],
+    [
+     3824,
+     13008
+    ],
+    [
+     15110,
+     12986
+    ],
+    [
+     15091,
+     3837
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IZOL FIR",
+   "id": "IZOL_FIR",
+   "type": "FIR",
+   "x": 10188,
+   "y": -518,
+   "px": 1573.8,
+   "py": 738.4,
+   "outline": [
+    [
+     15091,
+     3837
+    ],
+    [
+     13261,
+     3866
+    ],
+    [
+     11322,
+     3005
+    ],
+    [
+     9274,
+     1648
+    ],
+    [
+     7283,
+     1654
+    ],
+    [
+     5952,
+     998
+    ],
+    [
+     7277,
+     -125
+    ],
+    [
+     6893,
+     -1536
+    ],
+    [
+     7984,
+     -1149
+    ],
+    [
+     9878,
+     -1344
+    ],
+    [
+     9789,
+     -1955
+    ],
+    [
+     9286,
+     -2480
+    ],
+    [
+     9379,
+     -3930
+    ],
+    [
+     9696,
+     -4198
+    ],
+    [
+     10669,
+     -5040
+    ],
+    [
+     15075,
+     -5898
+    ],
+    [
+     15091,
+     3837
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IBTH FIR",
+   "id": "IBTH_FIR",
+   "type": "FIR",
+   "x": 2859,
+   "y": 633,
+   "px": 1115.7,
+   "py": 666.4,
+   "outline": [
+    [
+     3917,
+     -2547
+    ],
+    [
+     3350,
+     -1565
+    ],
+    [
+     -3712,
+     342
+    ],
+    [
+     -2762,
+     2906
+    ],
+    [
+     -2384,
+     3930
+    ],
+    [
+     3808,
+     3920
+    ],
+    [
+     5197,
+     3190
+    ],
+    [
+     5952,
+     998
+    ],
+    [
+     7277,
+     -125
+    ],
+    [
+     6893,
+     -1536
+    ],
+    [
+     3917,
+     -2547
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "IBTH FIR2",
+   "id": "IBTH_FIR2",
+   "type": "FIR",
+   "x": 1907,
+   "y": 1177,
+   "px": 1056.2,
+   "py": 632.4,
+   "outline": [
+    [
+     3350,
+     -1565
+    ],
+    [
+     -3712,
+     342
+    ],
+    [
+     -2762,
+     2906
+    ],
+    [
+     -2384,
+     3930
+    ],
+    [
+     3808,
+     3920
+    ],
+    [
+     5197,
+     3190
+    ],
+    [
+     5952,
+     998
+    ],
+    [
+     4362,
+     -1565
+    ],
+    [
+     3350,
+     -1565
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "ISKP FIR2",
+   "id": "ISKP_FIR2",
+   "type": "FIR",
+   "x": 6683,
+   "y": -2539,
+   "px": 1354.7,
+   "py": 864.7,
+   "outline": [
+    [
+     4950,
+     -5469
+    ],
+    [
+     4842,
+     -4858
+    ],
+    [
+     4422,
+     -3427
+    ],
+    [
+     3917,
+     -2547
+    ],
+    [
+     3350,
+     -1565
+    ],
+    [
+     4362,
+     -1565
+    ],
+    [
+     5952,
+     998
+    ],
+    [
+     7277,
+     -125
+    ],
+    [
+     6893,
+     -1536
+    ],
+    [
+     7984,
+     -1149
+    ],
+    [
+     9878,
+     -1344
+    ],
+    [
+     9789,
+     -1955
+    ],
+    [
+     9286,
+     -2480
+    ],
+    [
+     9379,
+     -3930
+    ],
+    [
+     9696,
+     -4198
+    ],
+    [
+     4950,
+     -5469
+    ]
+   ],
+   "source": "24SPY"
+  },
+  {
+   "name": "Greater Rockford",
+   "id": "Greater_Rockford",
+   "type": "island",
+   "x": -842,
+   "y": -5316,
+   "px": 884.4,
+   "py": 1038.2,
+   "box": {
+    "xMin": -3728,
+    "yMin": -7616,
+    "xMax": 1552,
+    "yMax": -2976
+   },
+   "areaPx": 41236,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Cyprus",
+   "id": "Cyprus",
+   "type": "island",
+   "x": 7360,
+   "y": -8511,
+   "px": 1397,
+   "py": 1237.9,
+   "box": {
+    "xMin": 4400,
+    "yMin": -10944,
+    "xMax": 9488,
+    "yMax": -6624
+   },
+   "areaPx": 32252,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Grindavik island",
+   "id": "Grindavik_island",
+   "type": "island",
+   "x": -8501,
+   "y": 1096,
+   "px": 405.7,
+   "py": 637.5,
+   "box": {
+    "xMin": -9680,
+    "yMin": -928,
+    "xMax": -7504,
+    "yMax": 2688
+   },
+   "areaPx": 15780,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Perth",
+   "id": "Perth",
+   "type": "island",
+   "x": 6904,
+   "y": 3993,
+   "px": 1368.5,
+   "py": 456.5,
+   "box": {
+    "xMin": 5360,
+    "yMin": 2720,
+    "xMax": 8624,
+    "yMax": 5248
+   },
+   "areaPx": 14800,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Izolirani",
+   "id": "Izolirani",
+   "type": "island",
+   "x": 11498,
+   "y": -201,
+   "px": 1655.6,
+   "py": 718.5,
+   "box": {
+    "xMin": 10224,
+    "yMin": -1216,
+    "xMax": 12816,
+    "yMax": 1408
+   },
+   "areaPx": 11436,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Orenji",
+   "id": "Orenji",
+   "type": "island",
+   "x": -145,
+   "y": 9049,
+   "px": 927.9,
+   "py": 140.4,
+   "box": {
+    "xMin": -1168,
+    "yMin": 7008,
+    "xMax": 1488,
+    "yMax": 10752
+   },
+   "areaPx": 11352,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Mellor island",
+   "id": "Mellor_island",
+   "type": "island",
+   "x": -2928,
+   "y": -3065,
+   "px": 754,
+   "py": 897.6,
+   "box": {
+    "xMin": -3536,
+    "yMin": -3744,
+    "xMax": -2256,
+    "yMax": -2496
+   },
+   "areaPx": 4800,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Saint Barthélemy",
+   "id": "Saint_Barth_lemy",
+   "type": "island",
+   "x": 3296,
+   "y": 879,
+   "px": 1143,
+   "py": 651.1,
+   "box": {
+    "xMin": 2416,
+    "yMin": 96,
+    "xMax": 4016,
+    "yMax": 1600
+   },
+   "areaPx": 4648,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Orenji (southern islet)",
+   "id": "Orenji_southern_islet_",
+   "type": "island",
+   "x": -224,
+   "y": 6685,
+   "px": 923,
+   "py": 288.2,
+   "box": {
+    "xMin": -1360,
+    "yMin": 6400,
+    "xMax": 1680,
+    "yMax": 7072
+   },
+   "areaPx": 2484,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Perth (northern islet, Sea Haven)",
+   "id": "Perth_northern_islet_Sea_Haven_",
+   "type": "island",
+   "x": 7025,
+   "y": 5004,
+   "px": 1376,
+   "py": 393.3,
+   "box": {
+    "xMin": 6704,
+    "yMin": 4544,
+    "xMax": 7408,
+    "yMax": 5536
+   },
+   "areaPx": 2044,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Islet north-east of Rockford (near HMS Carrier label)",
+   "id": "Islet_north_east_of_Rockford_near_HMS_Carrier_label_",
+   "type": "island",
+   "x": 980,
+   "y": -2862,
+   "px": 998.2,
+   "py": 884.9,
+   "box": {
+    "xMin": 496,
+    "yMin": -3168,
+    "xMax": 1424,
+    "yMax": -2560
+   },
+   "areaPx": 1652,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Izolirani (western islet, Scampton)",
+   "id": "Izolirani_western_islet_Scampton_",
+   "type": "island",
+   "x": 10397,
+   "y": 1082,
+   "px": 1586.8,
+   "py": 638.4,
+   "box": {
+    "xMin": 10032,
+    "yMin": 736,
+    "xMax": 10704,
+    "yMax": 1408
+   },
+   "areaPx": 1124,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Sauthemptona",
+   "id": "Sauthemptona",
+   "type": "island",
+   "x": -9267,
+   "y": -6412,
+   "px": 357.8,
+   "py": 1106.7,
+   "box": {
+    "xMin": -9680,
+    "yMin": -6720,
+    "xMax": -8848,
+    "yMax": -6112
+   },
+   "areaPx": 1060,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Skopelos",
+   "id": "Skopelos",
+   "type": "island",
+   "x": 7785,
+   "y": -3061,
+   "px": 1423.6,
+   "py": 897.3,
+   "box": {
+    "xMin": 7536,
+    "yMin": -3296,
+    "xMax": 7952,
+    "yMax": -2848
+   },
+   "areaPx": 500,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "Islet 1",
+   "id": "Islet_1",
+   "type": "island",
+   "x": 127,
+   "y": 7424,
+   "px": 944.9,
+   "py": 242,
+   "box": {
+    "xMin": -16,
+    "yMin": 7136,
+    "xMax": 272,
+    "yMax": 7680
+   },
+   "areaPx": 228,
+   "source": "land mask of world-map.png"
+  },
+  {
+   "name": "JSS Carrier",
+   "id": "JSS_Carrier",
+   "type": "carrier",
+   "px": 770,
+   "py": 485,
+   "source": "map label (approximate: no object drawn)",
+   "x": -2672,
+   "y": 3536
+  },
+  {
+   "name": "HMS Carrier",
+   "id": "HMS_Carrier",
+   "type": "carrier",
+   "px": 1066,
+   "py": 925,
+   "source": "map label (approximate: no object drawn)",
+   "x": 2064,
+   "y": -3504
+  },
+  {
+   "name": "Oil Rig",
+   "id": "Oil_Rig",
+   "type": "oil rig",
+   "px": 455,
+   "py": 910,
+   "source": "map label (approximate: no object drawn)",
+   "x": -7712,
+   "y": -3264
+  }
+ ]
+}

@@ -9,6 +9,7 @@ const { createLocator } = require('./lib/featureLocator');
 const { createPositionFilter } = require('./lib/positionFilter');
 const { pictureToGame } = require('./lib/frames');
 const { loadAirports, nearestAirport } = require('./lib/airports');
+const mapGrid = require('./mapGrid');
 
 const locator = createLocator();
 const airports = loadAirports();
@@ -56,15 +57,19 @@ async function handle({ callsign, kind, jpeg: buf }) {
   const p = pilot(callsign);
   const fix = await fixFromMinimap(blankButtons(shrink(image, MAX_MINI_WIDTH)), { locator });
   if (fix.error) return { ok: false, noMarker: !!fix.noMarker, reason: fix.error };
+  // where on the world-map grid (centre origin, 1/16 px; mapGrid.js), straight from the minimap match - no game frame
+  const g = mapGrid.pictureNmToGrid(fix.xNm, fix.yNm);
+  const gridInfo = mapGrid.describe(g.x, g.y);
   const adj = pictureToGame(fix.xNm, fix.yNm);
   const now = Date.now() / 1000;
   const verdict = p.filter.accept(adj.xNm, adj.yNm, fix.score, now);
-  if (!verdict.ok) return { ok: false, reason: `fix ${verdict.reason}` };
+  if (!verdict.ok) return { ok: false, reason: `fix ${verdict.reason}`, grid: gridInfo };
   const world = { lat: -adj.yNm / 60, lon: adj.xNm / 60 };
   const near = nearestAirport(airports, world);
   return {
     ok: true,
     fix: { score: fix.score, method: fix.method },
+    grid: gridInfo, // {x, y, px, py, island, nearest: [{where, ...}]}
     position: {
       distanceNm: Math.round(near.distanceNm * 100) / 100,
       bearingDeg: Math.round(near.bearingDeg * 10) / 10,
