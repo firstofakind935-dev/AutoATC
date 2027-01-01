@@ -51,6 +51,8 @@ async function locate(image, { minimapOnly = false, locator = createLocator() } 
   }
   const fix = await fixFromMinimap(blankButtons(shrink(mini, 1100)), { locator });
   if (fix.error) return { ok: false, reason: fix.error, minimap: rect };
+  // below the position filter's trust level (positionFilter.js TRUST_SCORE) - e.g. a coastline-only guess - it's not a fix
+  if (fix.score < 0.75) return { ok: false, reason: `only a weak match (${Math.round(fix.score * 100)}%, ${fix.method}) - not trusted`, minimap: rect };
   const g = grid.pictureNmToGrid(fix.xNm, fix.yNm); // the raw match on the world-map picture: no game frame involved
   return { ok: true, ...grid.describe(g.x, g.y), score: +fix.score.toFixed(2), method: fix.method, minimap: rect };
 }

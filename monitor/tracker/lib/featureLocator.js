@@ -21,6 +21,9 @@ const MIN_INLIER_RATIO = 0.4;
 const MAX_ROTATION_DEG = 8; // the minimap is north-up; a fit that needs a big rotation is a wrong match
 const RANSAC_PX = 4;
 const WORLD_SCALES = [1.0, 0.5, 0.29, 0.17, 0.1];
+// A minimap narrower than this (small screens, phones, UI scaling) has too few keypoints to match; enlarged to it
+// first, a 170-220 px minimap matches within ~2 px of the full-size one (tested down to 1100 px wide screenshots).
+const MIN_WIDTH = 400;
 const TILE_SCALES = [1.0, 0.7, 0.5, 1.4, 2.0, 0.35];
 
 let cvPromise = null;
@@ -211,9 +214,17 @@ function createLocator() {
       const refs = await loadRefs();
       const { cv } = refs;
       const rgba = cv.matFromImageData(image);
-      const gray = new cv.Mat();
+      let gray = new cv.Mat();
       cv.cvtColor(rgba, gray, cv.COLOR_RGBA2GRAY);
       rgba.delete();
+      const up = gray.cols < MIN_WIDTH ? MIN_WIDTH / gray.cols : 1;
+      if (up > 1) {
+        const big = new cv.Mat();
+        cv.resize(gray, big, new cv.Size(0, 0), up, up, cv.INTER_CUBIC);
+        gray.delete();
+        gray = big;
+        marker = { ...marker, x: marker.x * up, y: marker.y * up };
+      }
       try {
         // 1. the high-detail airport tiles, nearest first; 2. the world map itself
         const tiles = lastWorldPx

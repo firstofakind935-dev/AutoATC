@@ -23,3 +23,11 @@ test('a real PTFS screenshot (parked at Rockford stand 14) locates on the grid',
   assert.ok(Math.abs(r.x - 985) < 160 && Math.abs(r.y - -5125) < 160, `grid ${r.x}, ${r.y}`);
   assert.match(r.nearest[0].where, /S of IRFD Rockford/);
 });
+
+test('smaller screens: the same screenshot at 1280 and 960 px wide still locates (minimap found, enlarged to match)', async () => {
+  for (const f of ['ptfs_irfd_stand14_1280.jpg', 'ptfs_irfd_stand14_960.jpg']) {
+    const r = await locate(readImage(path.join(__dirname, 'fixtures', f)));
+    assert.ok(r.ok, `${f}: ${r.reason}`);
+    assert.ok(Math.abs(r.x - 985) < 160 && Math.abs(r.y - -5125) < 160, `${f}: grid ${r.x}, ${r.y}`);
+  }
+});
