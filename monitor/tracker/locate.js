@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Where is this aircraft? Reads the in-game PTFS minimap from a screenshot and gives the position on the world-map
-// grid (mapGrid.js: origin at the map's centre, 1 unit = 1/16 px, x right, y up) plus the nearest named places.
+// grid (mapGrid.js: origin at the map's centre, 1 unit = 0.02 px, x right, y up) plus the nearest named places.
 //
 //   node monitor/tracker/locate.js screenshot.jpg            a whole screen: the minimap is found on it
 //   node monitor/tracker/locate.js minimap.png --minimap     just the minimap

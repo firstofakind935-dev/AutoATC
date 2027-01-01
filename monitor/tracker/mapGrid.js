@@ -1,5 +1,5 @@
 // The world-map grid: origin at the centre of the radar's world map (world-map.png, 1874 x 1412), x right (east),
-// y up (north), 1 unit = 1/16 pixel. Built from the picture alone - no game-coordinate maths.
+// y up (north), 1 unit = 1/50 pixel (0.02 px). Built from the picture alone - no game-coordinate maths.
 //
 // The minimap tracker (lib/featureLocator.js, lib/mapFix.js) matches the in-game minimap against this same picture
 // (48 px per nm on the 1874-px copy), so its raw answer converts straight into the grid. data/ptfs-locations.json is
@@ -11,9 +11,9 @@ const path = require('path');
 const WIDTH = 1874;
 const HEIGHT = 1412;
 const ORIGIN_PX = { x: WIDTH / 2, y: HEIGHT / 2 }; // (937, 706)
-const UNITS_PER_PX = 16;
+const UNITS_PER_PX = 50;
 const PX_PER_NM = 48; // the tracker's world picture (data/featureRefs/index.json)
-const UNITS_PER_NM = UNITS_PER_PX * PX_PER_NM; // 768
+const UNITS_PER_NM = UNITS_PER_PX * PX_PER_NM; // 2400
 
 /** Picture pixel (1874-px world map, from its top-left) -> grid {x, y}. */
 const pxToGrid = (px, py) => ({ x: (px - ORIGIN_PX.x) * UNITS_PER_PX, y: (ORIGIN_PX.y - py) * UNITS_PER_PX });

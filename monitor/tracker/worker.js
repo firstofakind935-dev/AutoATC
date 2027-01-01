@@ -57,7 +57,7 @@ async function handle({ callsign, kind, jpeg: buf }) {
   const p = pilot(callsign);
   const fix = await fixFromMinimap(blankButtons(shrink(image, MAX_MINI_WIDTH)), { locator });
   if (fix.error) return { ok: false, noMarker: !!fix.noMarker, reason: fix.error };
-  // where on the world-map grid (centre origin, 1/16 px; mapGrid.js), straight from the minimap match - no game frame
+  // where on the world-map grid (centre origin, 0.02 px; mapGrid.js), straight from the minimap match - no game frame
   const g = mapGrid.pictureNmToGrid(fix.xNm, fix.yNm);
   const gridInfo = mapGrid.describe(g.x, g.y);
   const adj = pictureToGame(fix.xNm, fix.yNm);
